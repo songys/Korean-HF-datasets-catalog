@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-11-16T04:31:08.811448",
+  "statistics": {
+    "total_datasets": 3313,
+    "total_downloads": 3364085,
+    "total_likes": 16951,
+    "top_authors": {
+      "nmixx-fin": 38,
+      "PoSTMEDIA": 34,
+      "nayohan": 31,
+      "LLM-OS-Models": 30,
+      "jaeyong2": 27,
+      "werty1248": 26,
+      "Missing-texter": 26,
+      "davidkim205": 23,
+      "ChuGyouk": 21,
+      "KETI-NLP": 20
+    },
+    "top_tasks": {
+      "text-generation": 1001,
+      "text-classification": 473,
+      "question-answering": 417,
+      "translation": 225,
+      "automatic-speech-recognition": 145,
+      "text-retrieval": 128,
+      "feature-extraction": 112,
+      "token-classification": 105,
+      "image-to-text": 94,
+      "summarization": 89
+    },
+    "multilingual_count": 1858
+  }
+}

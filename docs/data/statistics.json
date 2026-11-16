@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-09T04:21:44.469269",
+  "last_updated": "2026-11-16T04:31:08.811448",
   "statistics": {
-    "total_datasets": 3245,
-    "total_downloads": 3353359,
-    "total_likes": 16817,
+    "total_datasets": 3313,
+    "total_downloads": 3364085,
+    "total_likes": 16951,
     "top_authors": {
       "nmixx-fin": 38,
       "PoSTMEDIA": 34,
@@ -17,17 +17,17 @@
       "KETI-NLP": 20
     },
     "top_tasks": {
-      "text-generation": 975,
-      "text-classification": 459,
-      "question-answering": 411,
-      "translation": 226,
-      "automatic-speech-recognition": 141,
-      "text-retrieval": 124,
+      "text-generation": 1001,
+      "text-classification": 473,
+      "question-answering": 417,
+      "translation": 225,
+      "automatic-speech-recognition": 145,
+      "text-retrieval": 128,
       "feature-extraction": 112,
-      "token-classification": 103,
-      "image-to-text": 92,
-      "summarization": 88
+      "token-classification": 105,
+      "image-to-text": 94,
+      "summarization": 89
     },
-    "multilingual_count": 1810
+    "multilingual_count": 1858
   }
 }

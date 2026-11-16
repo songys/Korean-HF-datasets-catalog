@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T04:21:44.572105",
+  "generated_at": "2026-11-16T04:31:08.950497",
   "trends": {
     "dates": [
       "20251012",
@@ -58,7 +58,8 @@
       "20261019",
       "20261026",
       "20261102",
-      "20261109"
+      "20261109",
+      "20261116"
     ],
     "total_datasets": [
       1326,
@@ -117,7 +118,8 @@
       3039,
       3105,
       3192,
-      3245
+      3245,
+      3313
     ],
     "total_downloads": [
       890871,
@@ -176,7 +178,8 @@
       2337824,
       2536718,
       2815801,
-      3353359
+      3353359,
+      3364085
     ],
     "total_likes": [
       10761,
@@ -235,7 +238,8 @@
       16225,
       16399,
       16682,
-      16817
+      16817,
+      16951
     ],
     "multilingual_count": [
       585,
@@ -294,13 +298,14 @@
       1674,
       1734,
       1793,
-      1810
+      1810,
+      1858
     ],
-    "growth_rate": 144.72,
+    "growth_rate": 149.85,
     "latest_stats": {
-      "total_datasets": 3245,
-      "total_downloads": 3353359,
-      "total_likes": 16817,
+      "total_datasets": 3313,
+      "total_downloads": 3364085,
+      "total_likes": 16951,
       "top_authors": {
         "nmixx-fin": 38,
         "PoSTMEDIA": 34,
@@ -314,21 +319,21 @@
         "KETI-NLP": 20
       },
       "top_tasks": {
-        "text-generation": 975,
-        "text-classification": 459,
-        "question-answering": 411,
-        "translation": 226,
-        "automatic-speech-recognition": 141,
-        "text-retrieval": 124,
+        "text-generation": 1001,
+        "text-classification": 473,
+        "question-answering": 417,
+        "translation": 225,
+        "automatic-speech-recognition": 145,
+        "text-retrieval": 128,
         "feature-extraction": 112,
-        "token-classification": 103,
-        "image-to-text": 92,
-        "summarization": 88
+        "token-classification": 105,
+        "image-to-text": 94,
+        "summarization": 89
       },
-      "multilingual_count": 1810
+      "multilingual_count": 1858
     },
     "first_date": "20251012",
-    "last_date": "20261109",
-    "total_weeks": 57
+    "last_date": "20261116",
+    "total_weeks": 58
   }
 }
