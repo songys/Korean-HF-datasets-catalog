@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T04:31:08.950497",
+  "generated_at": "2026-11-23T05:29:02.192853",
   "trends": {
     "dates": [
       "20251012",
@@ -59,7 +59,8 @@
       "20261026",
       "20261102",
       "20261109",
-      "20261116"
+      "20261116",
+      "20261123"
     ],
     "total_datasets": [
       1326,
@@ -119,7 +120,8 @@
       3105,
       3192,
       3245,
-      3313
+      3313,
+      3394
     ],
     "total_downloads": [
       890871,
@@ -179,7 +181,8 @@
       2536718,
       2815801,
       3353359,
-      3364085
+      3364085,
+      3518584
     ],
     "total_likes": [
       10761,
@@ -239,7 +242,8 @@
       16399,
       16682,
       16817,
-      16951
+      16951,
+      17450
     ],
     "multilingual_count": [
       585,
@@ -299,41 +303,42 @@
       1734,
       1793,
       1810,
-      1858
+      1858,
+      1917
     ],
-    "growth_rate": 149.85,
+    "growth_rate": 155.96,
     "latest_stats": {
-      "total_datasets": 3313,
-      "total_downloads": 3364085,
-      "total_likes": 16951,
+      "total_datasets": 3394,
+      "total_downloads": 3518584,
+      "total_likes": 17450,
       "top_authors": {
         "nmixx-fin": 38,
         "PoSTMEDIA": 34,
         "nayohan": 31,
         "LLM-OS-Models": 30,
+        "HYUKI5": 30,
+        "Missing-texter": 27,
         "jaeyong2": 27,
         "werty1248": 26,
-        "Missing-texter": 26,
-        "davidkim205": 23,
-        "ChuGyouk": 21,
-        "KETI-NLP": 20
+        "KETI-NLP": 24,
+        "davidkim205": 23
       },
       "top_tasks": {
-        "text-generation": 1001,
-        "text-classification": 473,
-        "question-answering": 417,
-        "translation": 225,
-        "automatic-speech-recognition": 145,
-        "text-retrieval": 128,
-        "feature-extraction": 112,
-        "token-classification": 105,
-        "image-to-text": 94,
-        "summarization": 89
+        "text-generation": 1026,
+        "text-classification": 483,
+        "question-answering": 428,
+        "translation": 227,
+        "automatic-speech-recognition": 146,
+        "text-retrieval": 134,
+        "feature-extraction": 113,
+        "token-classification": 107,
+        "image-to-text": 95,
+        "summarization": 90
       },
-      "multilingual_count": 1858
+      "multilingual_count": 1917
     },
     "first_date": "20251012",
-    "last_date": "20261116",
-    "total_weeks": 58
+    "last_date": "20261123",
+    "total_weeks": 59
   }
 }
