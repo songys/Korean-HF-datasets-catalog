@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:54:28.564121",
+  "generated_at": "2026-12-07T05:56:10.736059",
   "trends": {
     "dates": [
       "20251012",
@@ -61,7 +61,8 @@
       "20261109",
       "20261116",
       "20261123",
-      "20261130"
+      "20261130",
+      "20261207"
     ],
     "total_datasets": [
       1326,
@@ -123,7 +124,8 @@
       3245,
       3313,
       3394,
-      3489
+      3489,
+      3561
     ],
     "total_downloads": [
       890871,
@@ -185,7 +187,8 @@
       3353359,
       3364085,
       3518584,
-      3696614
+      3696614,
+      3964746
     ],
     "total_likes": [
       10761,
@@ -247,7 +250,8 @@
       16817,
       16951,
       17450,
-      17770
+      17770,
+      17142
     ],
     "multilingual_count": [
       585,
@@ -309,41 +313,42 @@
       1810,
       1858,
       1917,
-      1976
+      1976,
+      2023
     ],
-    "growth_rate": 163.12,
+    "growth_rate": 168.55,
     "latest_stats": {
-      "total_datasets": 3489,
-      "total_downloads": 3696614,
-      "total_likes": 17770,
+      "total_datasets": 3561,
+      "total_downloads": 3964746,
+      "total_likes": 17142,
       "top_authors": {
         "nmixx-fin": 38,
         "PoSTMEDIA": 34,
         "nayohan": 31,
         "LLM-OS-Models": 30,
         "HYUKI5": 30,
-        "Missing-texter": 28,
+        "Missing-texter": 29,
         "jaeyong2": 27,
         "werty1248": 26,
         "KETI-NLP": 24,
         "davidkim205": 23
       },
       "top_tasks": {
-        "text-generation": 1045,
-        "text-classification": 491,
-        "question-answering": 432,
-        "translation": 229,
-        "automatic-speech-recognition": 151,
-        "text-retrieval": 136,
+        "text-generation": 1061,
+        "text-classification": 502,
+        "question-answering": 445,
+        "translation": 234,
+        "automatic-speech-recognition": 149,
+        "text-retrieval": 139,
+        "token-classification": 116,
         "feature-extraction": 113,
-        "token-classification": 112,
-        "image-to-text": 97,
-        "summarization": 94
+        "image-to-text": 99,
+        "summarization": 93
       },
-      "multilingual_count": 1976
+      "multilingual_count": 2023
     },
     "first_date": "20251012",
-    "last_date": "20261130",
-    "total_weeks": 60
+    "last_date": "20261207",
+    "total_weeks": 61
   }
 }
