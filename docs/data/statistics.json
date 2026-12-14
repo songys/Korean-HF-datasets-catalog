@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-07T05:56:10.614194",
+  "last_updated": "2026-12-14T12:10:22.219411",
   "statistics": {
-    "total_datasets": 3561,
-    "total_downloads": 3964746,
-    "total_likes": 17142,
+    "total_datasets": 3675,
+    "total_downloads": 5225814,
+    "total_likes": 17712,
     "top_authors": {
       "nmixx-fin": 38,
       "PoSTMEDIA": 34,
@@ -17,17 +17,17 @@
       "davidkim205": 23
     },
     "top_tasks": {
-      "text-generation": 1061,
-      "text-classification": 502,
-      "question-answering": 445,
-      "translation": 234,
-      "automatic-speech-recognition": 149,
-      "text-retrieval": 139,
-      "token-classification": 116,
-      "feature-extraction": 113,
-      "image-to-text": 99,
-      "summarization": 93
+      "text-generation": 1082,
+      "text-classification": 506,
+      "question-answering": 459,
+      "translation": 239,
+      "automatic-speech-recognition": 154,
+      "text-retrieval": 146,
+      "token-classification": 117,
+      "feature-extraction": 115,
+      "image-to-text": 100,
+      "summarization": 94
     },
-    "multilingual_count": 2023
+    "multilingual_count": 2122
   }
 }
